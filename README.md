@@ -25,7 +25,7 @@ Aplikasi ini menerapkan sistem **Role-Based Access Control (RBAC)** dengan fitur
 Sistem ini menggunakan relasi database yang dinormalisasi untuk menjaga integritas data.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0ca55280-6aed-45f2-a99c-a64be3b8081a" width="600" style="border-radius: 8px; border: 1px solid #ddd;" />
+  <img width="539" height="519" alt="Image" src="https://github.com/user-attachments/assets/5275d662-6853-4a9d-a595-d627a29acec3" />
 </p>
 
 
@@ -34,8 +34,8 @@ Sistem ini menggunakan relasi database yang dinormalisasi untuk menjaga integrit
 | Tabel | Primary Key | Foreign Key | Fungsi |
 | :--- | :--- | :--- | :--- |
 | `users` | `id` | - | Autentikasi & Role |
-| `photos` | `id` | `user_id` | Katalog Produk |
-| `comments` | `id` | `photo_id`, `user_id` | Interaksi User |
+| `fotos` | `id` | `user_id` | Katalog Produk |
+| `komentarfotos` | `id` | `photo_id`, `user_id` | Interaksi User |
 
 ---
 
@@ -44,22 +44,23 @@ Sistem ini menggunakan relasi database yang dinormalisasi untuk menjaga integrit
 ### 🔐 Autentikasi
 Antarmuka Login dan Register yang bersih dan simpel.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/46c90775-83fc-4eea-b515-cb0cff771b66" width="800" />
+  <img width="1919" height="926" alt="Image" src="https://github.com/user-attachments/assets/88c055dc-6746-4e62-8455-56174e7f1e2a" /> 
 </p>
 
 ### 📱 Dashboard (User & Admin)
 Grid produk yang responsif untuk berbagai ukuran layar.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b62862f5-fb75-4c1d-8489-cd891b2a085d" width="400" />
-  <img src="https://github.com/user-attachments/assets/6501d916-915a-4f2d-8826-f1b74ce2477d" width="400" />
+  <img width="1919" height="917" alt="Image" src="https://github.com/user-attachments/assets/515d306b-0fc6-4145-b384-1a53fc90bd1a" />
+  <img width="1919" height="919" alt="Image" src="https://github.com/user-attachments/assets/b6e015be-3146-4183-9f6a-198404d3f850" />
+  <img width="1919" height="916" alt="Image" src="https://github.com/user-attachments/assets/f8177976-2b41-4ca0-8f70-9a90500b9b47" />
 </p>
 
 ### 🛠️ Panel Manajemen & Form (Admin Only)
 Kontrol penuh bagi administrator untuk mengelola konten galeri.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/faec19dc-c146-4b7c-a8b5-d431e7b93169" width="270" />
-  <img src="https://github.com/user-attachments/assets/3bf271cd-db93-4eea-9942-603044b8f0f8" width="270" />
-  <img src="https://github.com/user-attachments/assets/0a5a5df7-354b-4bd7-9f03-dfad669ef364" width="270" />
+  <img width="1919" height="920" alt="Image" src="https://github.com/user-attachments/assets/ec2a46fd-65e9-4f64-adff-64ca05645fe9" />
+  <img width="1919" height="922" alt="Image" src="https://github.com/user-attachments/assets/01c67dc6-33b7-4bd3-9ea4-cee56c731b72" />
+  <img width="1919" height="926" alt="Image" src="https://github.com/user-attachments/assets/1ea3ed0b-9e2c-498a-9168-55a251e4578b" />
 </p>
 
 ---
@@ -69,7 +70,7 @@ Cukup 4 langkah untuk menjalankan aplikasi di komputer lokal:
 
 ```bash
 # 1. Clone Repositori
-git clone [https://github.com/Revanmalangg/galeri.git](https://github.com/Revanmalangg/galeri.git) && cd galeri
+git clone [https://github.com/ReyGHz413/Katalog](https://github.com/ReyGHz413/Katalog) && cd katalog
 
 # 2. Persiapan Environment
 composer install && cp .env.example .env && php artisan key:generate
